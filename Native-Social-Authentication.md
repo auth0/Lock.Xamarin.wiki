@@ -35,7 +35,7 @@ Twitter authentication is done using [Reverse Auth](https://dev.twitter.com/docs
 
 To support Twitter authentication you need to configure the Twitter authentication provider:
 
-```objc
+```c#
 public override void FinishedLaunching(UIApplication application) {
   var twitterApiKey = ... //Remember to obfuscate your api key
   var twitterApiSecret = ... //Remember to obfuscate your api secret
